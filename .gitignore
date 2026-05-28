@@ -1,0 +1,32 @@
+# Gradle
+.gradle/
+build/
+out/
+
+# Fabric Loom cache (очень длинные пути — ломают Git на Windows)
+.gradle/loom-cache/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Mod output
+*.jar
+!gradle/wrapper/gradle-wrapper.jar

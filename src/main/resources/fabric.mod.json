@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "vmcalpha",
+  "version": "${version}",
+  "name": "VMC Alpha",
+  "description": "A Fabric mod providing the static foundation for a virtual-computer peripheral system.",
+  "license": "GPL-3.0-only",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.vmcalpha.VmcAlpha"
+    ],
+    "client": [
+      "com.vmcalpha.VmcAlphaClient"
+    ]
+  },
+  "depends": {
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabricloader": ">=0.14.0",
+    "fabric-api": "*"
+  }
+}
